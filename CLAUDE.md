@@ -56,6 +56,10 @@ Rules from the accepted ADRs:
 
 The app icon (ADR-0017) comes from the Icon Composer document `Resources/AppIcon.icon` (`icon.json` plus SVG layers). Tune its glass and appearances in Icon Composer (inside Xcode.app). `just bundle` compiles it with `xcrun actool` into `Contents/Resources` (`Assets.car` plus `AppIcon.icns`) before `codesign`. It passes absolute paths, because relative ones once resolved against another directory, and reads the deployment target from `LSMinimumSystemVersion`. `actool` can exit 0 without writing anything, so the next line fails the recipe unless both files exist. `Info.plist`'s `CFBundleIconName` and `CFBundleIconFile` must match `actool`'s `--app-icon AppIcon`. LaunchServices caches icons: after a rebuild, check with `lsregister -f` on the bundle or `killall Dock`, not by relaunching the app, which asks for the Keychain.
 
+## Work tracking
+
+Planned work lives in the repository: one spec per story in `docs/specs/` ([README](docs/specs/README.md)), named `NNNN-short-title.md` after its GitHub issue. The GitHub issue only tracks it and links the spec. Read a story's spec before starting it, and update the spec (its `status`, and anything that turned out differently) in the same pull request as the code, which says `Closes #NNNN`. Branches are `NNNN-short-title`; commit subjects end with `(#NNNN)`. Linear is no longer used: `PIN-NNN` in commits, ADRs and this file refers to [docs/specs/archive/README.md](docs/specs/archive/README.md).
+
 ## Formatting and lint
 
 - SwiftFormat reads its target Swift version from `.swift-version` (6.2). Its defaults rename Swift Testing functions to raw identifiers, e.g. `` @Test func `display name is investment simulator`() ``.
