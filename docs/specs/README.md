@@ -22,9 +22,10 @@ type: feature        # feature | improvement | bug | documentation | accessibili
 areas: [research]    # research | experiments | settings | persistence | tests
 priority: medium     # high | medium | low
 parent: 91           # epic's issue number, if any
-linear: PIN-472      # only for stories migrated from Linear
 ---
 ```
+
+A story migrated from Linear also has `linear: PIN-NNN`, its Linear id, listed in the archive's [Moved to GitHub](archive/README.md#moved-to-github) table.
 
 `type` and `areas` match the issue's labels (`area: research` and so on). Change both together.
 
