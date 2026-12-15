@@ -36,6 +36,8 @@ A story migrated from Linear also has `linear: PIN-NNN`, its Linear id, listed i
 3. Edit the issue to link the spec: `**Spec:** docs/specs/NNNN-short-title.md`.
 4. If it belongs to an epic, add it to the epic's Stories list and as a sub-issue on GitHub.
 
+New specs follow the template. Specs migrated from Linear keep the headings they had there, such as Finding, What to do and Done when; an epic lists its Stories and says when it's done.
+
 ## Branches and commits
 
 Name branches `NNNN-short-title` after the issue. Commit subjects end with the issue in parentheses, `Do the thing (#92)`, as they ended with `(PIN-NNN)` before; the merge adds the pull request's number after it.
