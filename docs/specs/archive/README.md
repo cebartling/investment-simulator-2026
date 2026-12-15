@@ -280,7 +280,7 @@ Done 2026-11-01 · labels: — · parent: [PIN-412](#pin-412)
 
 Done 2026-11-01 · labels: — · parent: [PIN-412](#pin-412)
 
-> Part of PIN-412 (Research). Builds on the spike (PIN-413) and the window shell (<issue id="2733235b-d68c-4e5d-ae00-1d432af36218" label="PIN-415" href="https://linea. …
+> Part of PIN-412 (Research). Builds on the spike (PIN-413) and the window shell (PIN-415) …
 
 <a id="pin-423"></a>
 ### PIN-423: App releases
@@ -350,21 +350,21 @@ Done 2026-11-01 · labels: — · parent: [PIN-412](#pin-412)
 
 Done 2026-11-01 · labels: Bug · parent: [PIN-412](#pin-412)
 
-> Part of PIN-412. Found in the review of PR [#43](https://github.com/cebartling/investment-simulator-2026/pull/43) (<issue id="57a7c276-233a-4617-a522-453c401a9e12" label="PIN-444" href="https://linear.app/pintail-consulting/is. …
+> Part of PIN-412. Found in the review of PR [#43](https://github.com/cebartling/investment-simulator-2026/pull/43) (PIN-444) …
 
 <a id="pin-462"></a>
 ### PIN-462: ChartPoint traps on a malformed session date
 
 Done 2026-11-01 · labels: Bug · parent: [PIN-412](#pin-412)
 
-> Part of PIN-412. Found in the review of PR [#43](https://github.com/cebartling/investment-simulator-2026/pull/43) (<issue id="57a7c276-233a-4617-a522-453c401a9e12" label="PIN-444" href="https://linear.app/pintail-consulting/is. …
+> Part of PIN-412. Found in the review of PR [#43](https://github.com/cebartling/investment-simulator-2026/pull/43) (PIN-444) …
 
 <a id="pin-463"></a>
 ### PIN-463: Share session-date parsing between ChartPoint, PriceDateFormatter and Core
 
 Done 2026-11-01 · labels: — · parent: [PIN-412](#pin-412)
 
-> Part of PIN-412. Found in the review of PR [#43](https://github.com/cebartling/investment-simulator-2026/pull/43) (<issue id="57a7c276-233a-4617-a522-453c401a9e12" label="PIN-444" href="https://linear.app/pintail-consulting/is. …
+> Part of PIN-412. Found in the review of PR [#43](https://github.com/cebartling/investment-simulator-2026/pull/43) (PIN-444) …
 
 <a id="pin-473"></a>
 ### PIN-473: Persistence: Migrate to SQLite database port
@@ -469,14 +469,14 @@ Done 2026-11-05 · labels: Improvement
 
 Done 2026-11-06 · labels: Improvement
 
-> Expand the height of all cards to match the tallest. {"type":"image","attrs":{"src":"https://uploads.linear.app/75b987be-865f-4ce9-b09a-3eab610d0038/73b6eee6-4746-4e7f-8997-119557923971/56016afc-d926-49d5-b15a-6a0f6d1a0e90?signature=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiLzc1Yjk4N2JlLTg2NWYtNGNlOS1iMDlhLTNlYWI2MTBkMDAzOC83M2I2ZWVlNi00NzQ2LTRlN2YtODk5Ny0xMTk1NTc5MjM5NzEvNTYwMTZhZmMtZDkyNi00OWQ1LWIxNWEtNmEwZjZkMWEwZTkwIiwi. …
+> Expand the height of all cards to match the tallest. …
 
 <a id="pin-510"></a>
 ### PIN-510: Experiments: Stock listings
 
 Done 2026-11-06 · labels: Feature
 
-> Currently we list purchases in one list and sales in a second list: {"type":"image","attrs":{"src":"https://uploads.linear.app/75b987be-865f-4ce9-b09a-3eab610d0038/82af1166-27e1-4665-9684-f60c1ff86451/109f5f44-ec1c-4c65-a409-d83ea0364087?signature=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiLzc1Yjk4N2JlLTg2NWYtNGNlOS1iMDlhLTNlYWI2MTBkMDAzOC84MmFmMTE2Ni0yN2UxLTQ2NjUtOTY4NC1mNjBjMWZmODY0NTEvMTA5ZjVmNDQtZWMxYy00YzY1LWE0MDktZDgzZ. …
+> Currently we list purchases in one list and sales in a second list: …
 
 <a id="pin-511"></a>
 ### PIN-511: Experiments: Live quote on a stock card's Overview
@@ -560,14 +560,14 @@ Done 2026-11-13 · labels: Improvement
 
 Canceled 2026-11-12 · labels: Bug
 
-> While checking PIN-490 on `main` (`68b3c04`), the debug build logged this AppKit runtime issue 18 times in about 26 seconds: ``` Invalid view geometry: width is negative. …
+> While checking PIN-490 on `main` (`68b3c04`), the debug build logged this AppKit runtime issue 18 times in about 26 seconds: `Invalid view geometry: width is negative.` …
 
 <a id="pin-529"></a>
 ### PIN-529: Research: follow-ups to section error handling (PIN-455 review)
 
 Done 2026-11-15 · labels: Improvement · continued in [#76](../0076-research-section-error-handling-follow-ups.md)
 
-> Eight follow-ups from the code review of PIN-455 (PR <pull-request id="21178376-7080-415f-9147-e02141e3794e" label="cebartling/investment-simulator-2026#48" href="https://linear.app/pintail-consulting/review/share-section-error-mapping-between-load-and-showst. …
+> Eight follow-ups from the code review of PIN-455 (PR [#48](https://github.com/cebartling/investment-simulator-2026/pull/48)) …
 
 <a id="pin-530"></a>
 ### PIN-530: Lint: fail when Core or Presentation imports a framework outside its allow-list
