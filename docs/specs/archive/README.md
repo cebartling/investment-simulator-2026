@@ -1,6 +1,6 @@
 # Linear archive
 
-Investment Simulator was tracked in Linear (team key `PIN`) until 2026-12-14. Open stories moved to GitHub Issues with specs in this folder; this page keeps a record of every story that was finished or cancelled there, so `PIN-NNN` references in commits, ADRs, CLAUDE.md and code comments still lead somewhere.
+Investment Simulator was tracked in Linear (team key `PIN`) until 2026-12-14. Open stories moved to GitHub Issues with specs in this folder, listed under [Moved to GitHub](#moved-to-github); this page also keeps a record of every story that was finished or cancelled there, so `PIN-NNN` references in commits, ADRs, CLAUDE.md and code comments still lead somewhere.
 
 Each entry has Linear's metadata and the opening of its description. The full reasoning usually lives in the ADR it names and in the commits and pull requests that did the work: `git log --grep PIN-NNN` finds them.
 
@@ -77,6 +77,28 @@ Each entry has Linear's metadata and the opening of its description. The full re
 | [PIN-529](#pin-529) | Research: follow-ups to section error handling (PIN-455 review) | Improvement | Done | 2026-11-15 |  |
 | [PIN-530](#pin-530) | Lint: fail when Core or Presentation imports a framework outside its allow-list | Improvement | Done | 2026-11-14 |  |
 | [PIN-531](#pin-531) | ADR-0009: record that CI pins its lint tools and downloads them through the GitHub API | Improvement | Done | 2026-11-14 |  |
+
+## Moved to GitHub
+
+Stories still open in Linear on 2026-12-14 became these issues and specs. PIN-529 is also listed above, since Linear had marked it Done. Pull request [#75](https://github.com/cebartling/investment-simulator-2026/pull/75) had already done its stories, PIN-465 to PIN-472.
+
+| Linear | Issue | Spec |
+| --- | --- | --- |
+| PIN-465 | [#77](https://github.com/cebartling/investment-simulator-2026/issues/77) | [Research: StatementTableLoader.answer duplicates the "retry can't help" error set](../0077-statement-loader-duplicates-retry-cant-help-set.md) |
+| PIN-466 | [#78](https://github.com/cebartling/investment-simulator-2026/issues/78) | [Research: MarketDataError.emptyReason's default lets a new case skip classification](../0078-empty-reason-default-skips-classification.md) |
+| PIN-467 | [#80](https://github.com/cebartling/investment-simulator-2026/issues/80) | [Research: unsupportedCurrency empty state reads wrong in non-statement sections](../0080-unsupported-currency-empty-state-outside-statements.md) |
+| PIN-468 | [#82](https://github.com/cebartling/investment-simulator-2026/issues/82) | [Research: statements show "No financial statements" when only older periods are in another currency](../0082-statements-no-data-when-older-periods-other-currency.md) |
+| PIN-469 | [#81](https://github.com/cebartling/investment-simulator-2026/issues/81) | [Research: pin the unsupportedCurrency empty state for every section, not just dividends](../0081-pin-unsupported-currency-for-every-section.md) |
+| PIN-470 | [#83](https://github.com/cebartling/investment-simulator-2026/issues/83) | [Research: remember empty statement selections so re-showing them doesn't re-request](../0083-remember-empty-statement-selections.md) |
+| PIN-471 | [#84](https://github.com/cebartling/investment-simulator-2026/issues/84) | [Research: showStatements still hand-rolls the skeleton of load(_:from:)](../0084-show-statements-hand-rolls-load-skeleton.md) |
+| PIN-472 | [#79](https://github.com/cebartling/investment-simulator-2026/issues/79) | [Research: fold emptyReason into sectionState() and fix its doc comment](../0079-fold-empty-reason-into-section-state.md) |
+| PIN-481 | [#85](https://github.com/cebartling/investment-simulator-2026/issues/85) | [Persistence: corrupt-row details show a raw enum dump instead of a description](../0085-corrupt-row-details-show-enum-dump.md) |
+| PIN-486 | [#86](https://github.com/cebartling/investment-simulator-2026/issues/86) | [Record in an ADR that Settings shows the stored contact email](../0086-adr-settings-shows-stored-contact-email.md) |
+| PIN-487 | [#87](https://github.com/cebartling/investment-simulator-2026/issues/87) | [Settings: rethink the bullet placeholder in the API key field](../0087-settings-api-key-bullet-placeholder.md) |
+| PIN-488 | [#88](https://github.com/cebartling/investment-simulator-2026/issues/88) | [SettingsModel tests: cover the remaining email-loading paths](../0088-settings-model-email-loading-tests.md) |
+| PIN-525 | [#89](https://github.com/cebartling/investment-simulator-2026/issues/89) | [Core: Purchase.sessionDate repeats Quote.sessionDate's switch](../0089-purchase-session-date-repeats-quote-switch.md) |
+| PIN-526 | [#90](https://github.com/cebartling/investment-simulator-2026/issues/90) | [Tests: ids come from UUID(), against the no-system-randomness rule](../0090-tests-ids-from-uuid.md) |
+| PIN-529 | [#76](https://github.com/cebartling/investment-simulator-2026/issues/76) | [Research: follow-ups to section error handling](../0076-research-section-error-handling-follow-ups.md) |
 
 ## Entries
 
