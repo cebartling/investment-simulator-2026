@@ -1,7 +1,7 @@
 ---
 issue: 80
 title: "Research: unsupportedCurrency empty state reads wrong in non-statement sections"
-status: open
+status: done
 type: improvement
 areas: [research]
 priority: low
@@ -12,6 +12,8 @@ linear: PIN-467
 # Research: unsupportedCurrency empty state reads wrong in non-statement sections
 
 Tracked in [#80](https://github.com/cebartling/investment-simulator-2026/issues/80). Part of [#76](0076-research-section-error-handling-follow-ups.md), Research: follow-ups to section error handling.
+
+Done by pull request [#75](https://github.com/cebartling/investment-simulator-2026/pull/75) (`ba56276`), before work tracking moved to GitHub.
 
 From the code review of [PIN-455](archive/README.md#pin-455) ([#48](https://github.com/cebartling/investment-simulator-2026/pull/48)).
 

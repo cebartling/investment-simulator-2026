@@ -1,7 +1,7 @@
 ---
 issue: 81
 title: "Research: pin the unsupportedCurrency empty state for every section, not just dividends"
-status: open
+status: done
 type: improvement
 areas: [research, tests]
 priority: low
@@ -12,6 +12,8 @@ linear: PIN-469
 # Research: pin the unsupportedCurrency empty state for every section, not just dividends
 
 Tracked in [#81](https://github.com/cebartling/investment-simulator-2026/issues/81). Part of [#76](0076-research-section-error-handling-follow-ups.md), Research: follow-ups to section error handling.
+
+Done by pull request [#75](https://github.com/cebartling/investment-simulator-2026/pull/75) (`ba56276`), before work tracking moved to GitHub.
 
 From the code review of [PIN-455](archive/README.md#pin-455) ([#48](https://github.com/cebartling/investment-simulator-2026/pull/48)).
 

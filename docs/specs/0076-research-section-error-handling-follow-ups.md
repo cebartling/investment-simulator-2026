@@ -1,7 +1,7 @@
 ---
 issue: 76
 title: "Research: follow-ups to section error handling"
-status: open
+status: done
 type: epic
 areas: [research]
 priority: low
@@ -18,7 +18,7 @@ Eight follow-ups from the code review of [PIN-455](archive/README.md#pin-455) ([
 
 Nothing is broken for users today. Most of the stories guard against a new error case being classified in one place and not the other. The rest are rare wording problems or skipped requests. Three can be closed as won't-do.
 
-Linear marked the parent Done while its children were still open; it is reopened here so the stories have a home.
+Linear marked the parent Done but left its children open, so they moved here with it. Pull request [#75](https://github.com/cebartling/investment-simulator-2026/pull/75) (`ba56276`) had already done all eight before the move, none as won't-do, and kept `.unsupportedCurrency` an empty state in every section.
 
 ## Order
 

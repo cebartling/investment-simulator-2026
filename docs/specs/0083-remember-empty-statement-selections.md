@@ -1,7 +1,7 @@
 ---
 issue: 83
 title: "Research: remember empty statement selections so re-showing them doesn't re-request"
-status: open
+status: done
 type: improvement
 areas: [research]
 priority: low
@@ -12,6 +12,8 @@ linear: PIN-470
 # Research: remember empty statement selections so re-showing them doesn't re-request
 
 Tracked in [#83](https://github.com/cebartling/investment-simulator-2026/issues/83). Part of [#76](0076-research-section-error-handling-follow-ups.md), Research: follow-ups to section error handling.
+
+Done by pull request [#75](https://github.com/cebartling/investment-simulator-2026/pull/75) (`ba56276`), before work tracking moved to GitHub.
 
 From the code review of [PIN-455](archive/README.md#pin-455) ([#48](https://github.com/cebartling/investment-simulator-2026/pull/48)). Pre-existing; [PIN-455](archive/README.md#pin-455) only changed how the error is mapped on this line.
 
