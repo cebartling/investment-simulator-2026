@@ -27,5 +27,5 @@ As an investor, I want a purchase made from Research to remember what I saw when
 ## Architecture notes
 
 * A Core value type (for example `ResearchSnapshot`) held by `Purchase` and `BuyLimitOrder` as an optional; money as `Money`, ratios as `Decimal`, stored as decimal strings in a new migration.
-* The hand-off is `LibraryWindowModel.beginPurchase(of:in:)` / `beginBuyLimitOrder(of:in:)` (ADR-0020); the snapshot rides along with the ticker.
-* Needs an ADR or an amendment to ADR-0020.
+* The hand-off is `LibraryWindowModel.beginPurchase(of:in:)` / `beginBuyLimitOrder(of:in:)` (ADR-0021); the snapshot rides along with the ticker.
+* Needs an ADR or an amendment to ADR-0021.
